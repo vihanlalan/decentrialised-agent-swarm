@@ -1,0 +1,17 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.DS_Store
+.env
+corpus/
+support_tickets.csv
+sample_support_tickets.csv
+output.csv
+log.txt
+*.zip

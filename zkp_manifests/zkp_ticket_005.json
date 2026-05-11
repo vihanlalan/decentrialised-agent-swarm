@@ -1,0 +1,14 @@
+{
+  "ticket_id": "ticket_005",
+  "proofs": [
+    {
+      "token": "[ZK_VERIFIED_ORDER_ID_c909e72d]",
+      "pii_type": "ORDER_ID",
+      "original_hash": "c909e72d2726cd72c015f5ca0b16b893fea943c9898fb80782ce03d90ba0fd89",
+      "salt": "4e04bb6c7cef77b0",
+      "verified": true
+    }
+  ],
+  "redaction_count": 1,
+  "integrity_hash": "42212319aa29745675968164d6d66fa207df6cf5032d8f59e801d4ef04e2ad93"
+}
